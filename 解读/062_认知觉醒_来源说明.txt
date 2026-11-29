@@ -1,0 +1,13 @@
+认知觉醒：开启自我改变的原动力
+周岭 著 · 人民邮电出版社 · 2020年9月 · ISBN 9787115543424
+
+来源：https://github.com/ytx-readings/zl-books
+      commit 32a33713e6ea4c30a718812f008c22626069fbdf（MIT License）
+取得日期：2026-11-17
+原始文件名：认知觉醒：开启自我改变的原动力（当你认知觉醒，何惧焦虑迷茫！畅销书《反本能》作者卫蓝激赏力荐！） (周岭 [周岭]) (Z-Library).epub
+
+说明：
+- 本 epub 为 Z-Library 流传版，原样保存。
+- 源文件混入两处他书广告（《火星崛起2》推广页）及扉页/后记的 QQ 引流段，
+  全文提取版（Library/062_认知觉醒.txt）已剔除，正文逐字保留。
+- 默认书源仓 jbiaojerry/ebook-treasure-chest 无此书，故改走上述专仓。
